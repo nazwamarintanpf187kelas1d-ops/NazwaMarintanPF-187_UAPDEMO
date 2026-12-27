@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+scikit-learn
+tensorflow
+shap
+joblib
+pyarrow<26

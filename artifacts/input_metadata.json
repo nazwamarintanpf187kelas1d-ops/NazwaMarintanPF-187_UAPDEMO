@@ -1,0 +1,148 @@
+{
+  "numeric": {
+    "num_passengers": {
+      "min": 1.0,
+      "max": 9.0,
+      "median": 1.0
+    },
+    "purchase_lead": {
+      "min": 0.0,
+      "max": 704.0,
+      "median": 51.0
+    },
+    "length_of_stay": {
+      "min": 0.0,
+      "max": 778.0,
+      "median": 17.0
+    },
+    "flight_hour": {
+      "min": 0.0,
+      "max": 23.0,
+      "median": 9.0
+    },
+    "wants_extra_baggage": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "wants_preferred_seat": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "wants_in_flight_meals": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "flight_duration": {
+      "min": 4.67,
+      "max": 9.5,
+      "median": 7.57
+    }
+  },
+  "categorical": {
+    "sales_channel": [
+      "Internet",
+      "Mobile"
+    ],
+    "trip_type": [
+      "RoundTrip",
+      "OneWay",
+      "CircleTrip"
+    ],
+    "flight_day": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sun",
+      "Sat"
+    ],
+    "route": [
+      "AKLKUL",
+      "PENTPE",
+      "MELSGN",
+      "ICNSIN",
+      "DMKKIX",
+      "ICNSYD",
+      "DMKPER",
+      "DPSICN",
+      "DMKOOL",
+      "MELTPE",
+      "MELPEN",
+      "SGNSYD",
+      "COKSYD",
+      "DMKSYD",
+      "COKMEL",
+      "CMBMEL",
+      "HNDPEN",
+      "JHBKTM",
+      "PENPER",
+      "CGKICN",
+      "CGKHND",
+      "HKTICN",
+      "DPSPVG",
+      "PENSYD",
+      "DPSKIX",
+      "CTSDMK",
+      "PERSGN",
+      "DMKMEL",
+      "ICNPER",
+      "CGKKIX",
+      "HKTSYD",
+      "COKPER",
+      "KTMPEN",
+      "HKTPER",
+      "CMBSYD",
+      "ICNPEN",
+      "PERTPE",
+      "DPSHND",
+      "OOLSGN",
+      "ICNMEL"
+    ],
+    "booking_origin": [
+      "Australia",
+      "Malaysia",
+      "South Korea",
+      "Japan",
+      "China",
+      "Indonesia",
+      "Taiwan",
+      "Thailand",
+      "India",
+      "New Zealand",
+      "Singapore",
+      "United States",
+      "Vietnam",
+      "Hong Kong",
+      "Macau",
+      "Philippines",
+      "United Kingdom",
+      "Brunei",
+      "Cambodia",
+      "(not set)",
+      "Sri Lanka",
+      "France",
+      "Italy",
+      "Canada",
+      "Germany",
+      "Netherlands",
+      "Myanmar (Burma)",
+      "Mauritius",
+      "United Arab Emirates",
+      "Nepal",
+      "Saudi Arabia",
+      "Bangladesh",
+      "Russia",
+      "Spain",
+      "Laos",
+      "Switzerland",
+      "Iran",
+      "Sweden",
+      "Qatar",
+      "Chile"
+    ]
+  }
+}

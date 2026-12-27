@@ -1,0 +1,18 @@
+{
+  "Random Forest": {
+    "Accuracy": 0.701633,
+    "Precision": 0.29854,
+    "Recall": 0.733424,
+    "F1-score": 0.424349,
+    "ROC-AUC": 0.773342,
+    "PR-AUC": 0.350764
+  },
+  "Feedforward Neural Network": {
+    "Accuracy": 0.69788,
+    "Precision": 0.292818,
+    "Recall": 0.717185,
+    "F1-score": 0.415849,
+    "ROC-AUC": 0.765709,
+    "PR-AUC": 0.348122
+  }
+}
