@@ -6,11 +6,11 @@ Proyek Final Exam Praktikum Machine Learning, Laboratorium Informatika, Universi
 
 | | |
 |---|---|
-| **Nama** | `[ISI NAMA LENGKAP]` |
-| **NIM** | `[ISI NIM]` |
+| **Nama** | `Nazwa Marintan Putri Faradila` |
+| **NIM** | `202310370311187` |
 | **Tipe Data** | Tabular Data (Numerical/Categorical) |
 | **Tema** | Travel |
-| **Live Demo** | `[ISI LINK DEMO]` |
+| **Live Demo** | http://nazwamarintanuapdemo2026.streamlit.app/ |
 
 ---
 
@@ -226,7 +226,7 @@ Karena hanya sekitar 15% sesi yang selesai, model yang selalu menebak "tidak sel
 
 ## 5. Live Demo Link
 
-🔗 **Aplikasi web:** `[ISI LINK DEMO]`
+🔗 **Aplikasi web:** `http://nazwamarintanuapdemo2026.streamlit.app/`
 
 | | |
 |---|---|
@@ -281,6 +281,6 @@ Karena hanya sekitar 15% sesi yang selesai, model yang selalu menebak "tidak sel
 
 ## 👤 Author
 
-**[NAMA LENGKAP]** (NIM `[NIM]`)
+**NzwaMarintanPF** (NIM '202310370311187`)
 Informatika, Universitas Muhammadiyah Malang
-GitHub: [@username](https://github.com/[USERNAME])
+GitHub: [@username]https://github.com/nazwamarintanpf187kelas1d-ops/NazwaMarintanPF-187_UAPDEMO])
