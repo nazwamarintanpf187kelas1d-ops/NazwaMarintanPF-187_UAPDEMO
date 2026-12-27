@@ -232,7 +232,7 @@ Karena hanya sekitar 15% sesi yang selesai, model yang selalu menebak "tidak sel
 |---|---|
 | Backend | `[Flask / FastAPI]` |
 | Frontend | HTML, CSS, JavaScript |
-| Hosting | `[ISI PLATFORM]` |
+| Hosting | `Streamlit]` |
 
 ---
 
@@ -283,4 +283,4 @@ Karena hanya sekitar 15% sesi yang selesai, model yang selalu menebak "tidak sel
 
 **NzwaMarintanPF** (NIM '202310370311187`)
 Informatika, Universitas Muhammadiyah Malang
-GitHub: [@username]https://github.com/nazwamarintanpf187kelas1d-ops/NazwaMarintanPF-187_UAPDEMO])
+GitHub: [nazwamarintanpf187kelas1d-ops]https://github.com/nazwamarintanpf187kelas1d-ops/NazwaMarintanPF-187_UAPDEMO])
